@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "watch-classic",
+      "description": "Premium classic wristwatch",
+      "imageUrl": "https://picsum.photos/seed/kyvy-watch/800/1000",
+      "imageHint": "men watch luxury"
+    },
+    {
+      "id": "wallet-leather",
+      "description": "Handcrafted leather wallet",
+      "imageUrl": "https://picsum.photos/seed/kyvy-wallet/800/1000",
+      "imageHint": "leather wallet"
+    },
+    {
+      "id": "bag-backpack",
+      "description": "Minimalist urban backpack",
+      "imageUrl": "https://picsum.photos/seed/kyvy-backpack/800/1000",
+      "imageHint": "minimalist backpack"
+    },
+    {
+      "id": "shoes-sneakers",
+      "description": "Contemporary leather sneakers",
+      "imageUrl": "https://picsum.photos/seed/kyvy-shoes/800/1000",
+      "imageHint": "leather sneakers"
+    },
+    {
+      "id": "grooming-kit",
+      "description": "Essential grooming collection",
+      "imageUrl": "https://picsum.photos/seed/kyvy-grooming/800/1000",
+      "imageHint": "men grooming"
+    },
+    {
+      "id": "apparel-jacket",
+      "description": "Tailored casual jacket",
+      "imageUrl": "https://picsum.photos/seed/kyvy-jacket/800/1000",
+      "imageHint": "men jacket"
+    }
+  ]
 }
